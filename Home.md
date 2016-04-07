@@ -1,3 +1,2 @@
 #Penrose Tiling  
-
-![f1](http://postimg.org/image/bppukbkgn/)
+![]([url=http://postimg.org/image/bppukbkgn/][img]http://s15.postimg.org/bppukbkgn/triangle_Impage.jpg[/img][/url])![]([url=http://postimg.org/image/bppukbkgn/][img]http://s15.postimg.org/bppukbkgn/triangle_Impage.jpg[/img][/url])
